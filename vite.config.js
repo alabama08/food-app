@@ -7,7 +7,7 @@ export default defineConfig({
   server: {
     proxy: {
       '/api': {
-        target: 'https://food-delivery-api-rcff.onrender.com',
+        target: 'https://food-api-cvoh.onrender.com',
         changeOrigin: true,
         secure: false,
       }

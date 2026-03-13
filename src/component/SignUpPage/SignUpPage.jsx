@@ -6,7 +6,7 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faEye, faEyeSlash } from "@fortawesome/free-solid-svg-icons";
 import "./SignUpPage.css";
 
-const API_BASE_URL = 'https://food-delivery-api-rcff.onrender.com';
+const API_BASE_URL = 'https://food-api-cvoh.onrender.com';
 
 const SignUp = () => {
   const [formData, setFormData] = useState({

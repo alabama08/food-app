@@ -6,7 +6,7 @@ import axios from 'axios';
 
 const EcomContext = createContext();
 
-const apiUrl = import.meta.env.VITE_API_URL || 'https://food-delivery-api-rcff.onrender.com';
+const apiUrl = import.meta.env.VITE_API_URL || 'https://food-api-cvoh.onrender.com';
 
 export const useEcom = () => useContext(EcomContext);
 

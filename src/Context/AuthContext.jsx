@@ -2,7 +2,7 @@ import React, { createContext, useState, useEffect, useContext, useCallback, use
 import axios from "axios";
 
 const AuthContext = createContext();
-const API_BASE_URL = 'https://food-delivery-api-rcff.onrender.com/api';
+const API_BASE_URL = 'https://food-api-cvoh.onrender.com/api';
 
 export const useAuth = () => {
   const context = useContext(AuthContext);

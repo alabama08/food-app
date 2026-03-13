@@ -15,13 +15,13 @@ const SearchResultsPage = () => {
 
   useEffect(() => {
     // Fetch restaurants
-    fetch(`https://food-delivery-api-rcff.onrender.com/api/restaurants?search=${searchTerm}`)
+    fetch(`https://food-api-cvoh.onrender.com/api/restaurants?search=${searchTerm}`)
       .then(response => response.json())
       .then(data => setRestaurants(data))
       .catch(error => console.error('Error fetching restaurants:', error));
 
     // Fetch menu items
-    fetch(`https://food-delivery-api-rcff.onrender.com/api/menu?search=${searchTerm}`)
+    fetch(`https://food-api-cvoh.onrender.com/api/menu?search=${searchTerm}`)
       .then(response => response.json())
       .then(data => setMenuItems(data))
       .catch(error => console.error('Error fetching menu items:', error));
@@ -45,7 +45,7 @@ const SearchResultsPage = () => {
           {restaurants.map(restaurant => (
             <Link to={`/restaurant/${restaurant._id}`} key={restaurant._id} className="restaurant-card">
               <div className="card-image">
-                <img src={`https://food-delivery-api-rcff.onrender.com${restaurant.image}`} alt={restaurant.name} />
+                <img src={`https://food-api-cvoh.onrender.com${restaurant.image}`} alt={restaurant.name} />
               </div>
               <div className="card-content">
                 <h3>{restaurant.name}</h3>
@@ -63,7 +63,7 @@ const SearchResultsPage = () => {
           {menuItems.map(item => (
             <div key={item._id} className="menu-item-card">
               <div className="card-image">
-                <img src={`https://food-delivery-api-rcff.onrender.com/uploads/${item.image}`} alt={item.name} />
+                <img src={`https://food-api-cvoh.onrender.com/uploads/${item.image}`} alt={item.name} />
               </div>
               <div className="card-content">
                 <h3>{item.name}</h3>
